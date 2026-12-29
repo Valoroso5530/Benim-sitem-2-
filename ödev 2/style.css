@@ -1,0 +1,280 @@
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Arial", Georgia, serif;
+  background-color: #141414;
+  color: #f6e7b4;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+body.ana-sayfa-bg {
+  background-color: #0a1226;
+  background-image:
+    linear-gradient(rgba(10, 18, 38, 0.58), rgba(10, 18, 38, 0.68)),
+    url("ana sayfa.jpg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+  padding-top: 48px;
+}
+
+/* Yildizli Gece uyumlu, seffaf koyu cam menu kutusu */
+.ana-kutu {
+  width: 340px;
+  max-width: calc(100% - 32px);
+  margin: 0 auto;
+  padding: 28px 30px;
+  background-color: rgba(10, 18, 38, 0.45);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 224, 130, 0.28);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+}
+
+.ana-kutu h2 {
+  margin: 0 0 20px 0;
+  padding-bottom: 12px;
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: #f6e7b4;
+  border-bottom: 1px solid rgba(246, 231, 180, 0.25);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.ana-kutu .menu {
+  margin-bottom: 0;
+}
+
+.ana-kutu .menu a {
+  display: block;
+  margin: 10px 0;
+  padding: 11px 16px;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0.6px;
+  text-decoration: none;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(246, 231, 180, 0.18);
+  transition: all 0.2s ease;
+}
+
+a:link {
+  color: #f6e7b4;
+}
+
+a:visited {
+  color: #f6e7b4;
+}
+
+a:hover {
+  color: #ffd666;
+  text-decoration: underline;
+}
+
+a:active {
+  color: #f6e7b4;
+}
+
+.kutu-alani {
+  width: 960px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.kart {
+  float: left;
+  width: 218px;
+  margin: 10px;
+  padding: 8px;
+  background-color: #1e1e1e;
+  border: 1px solid #333333;
+  box-sizing: border-box;
+}
+
+.kart img {
+  width: 100%;
+  height: 130px;
+  border: 1px solid #444444;
+}
+
+.kart-baslik {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #f6e7b4;
+}
+
+.detay-kutu {
+  width: 720px;
+  margin: 20px auto;
+  padding: 18px;
+  background-color: #1e1e1e;
+  border: 1px solid #333333;
+}
+
+.detay-kutu img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #444444;
+}
+
+.aciklama {
+  margin-top: 16px;
+  text-align: left;
+  line-height: 1.6;
+  font-size: 15px;
+  color: #f6e7b4;
+}
+
+/* Ana sayfa kutusu yildiz sarisi kalsin, hover'da koyu lacivert ustunde parlak sariya gecsin */
+.ana-kutu a,
+.ana-kutu a:link,
+.ana-kutu a:visited,
+.ana-kutu a:active {
+  color: #f6e7b4;
+}
+
+.ana-kutu .menu a:hover {
+  color: #0b132b;
+  background-color: rgba(255, 214, 102, 0.88);
+  border-color: rgba(255, 214, 102, 1);
+  box-shadow: 0 0 16px rgba(255, 214, 102, 0.4);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+/* Kategori sayfalari (kok dizin) - Yildizli Gece arka plan */
+body.koyu-sayfa {
+  background-color: #0a1226;
+  background-image:
+    linear-gradient(rgba(10, 18, 38, 0.72), rgba(10, 18, 38, 0.84)),
+    url("ana sayfa.jpg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* Detay sayfalari (alt klasorler) - bir ust dizindeki gorsel */
+body.koyu-sayfa.detay-sayfa {
+  background-image:
+    linear-gradient(rgba(10, 18, 38, 0.78), rgba(10, 18, 38, 0.88)),
+    url("../ana sayfa.jpg");
+}
+
+/* Diger tum sayfalarda yazilar ve linkler BENIM SITEM sarisi olsun */
+body.koyu-sayfa,
+body.koyu-sayfa h2,
+body.koyu-sayfa .kart-baslik,
+body.koyu-sayfa .aciklama,
+body.koyu-sayfa a,
+body.koyu-sayfa a:link,
+body.koyu-sayfa a:visited,
+body.koyu-sayfa a:active {
+  color: #f6e7b4;
+}
+
+body.koyu-sayfa h2 {
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
+/* Alt sayfalardaki menu ve kart linklerinin alt cizgisini kaldir */
+body.koyu-sayfa .menu a,
+body.koyu-sayfa .kart-baslik a,
+body.koyu-sayfa .menu a:link,
+body.koyu-sayfa .menu a:visited,
+body.koyu-sayfa .kart-baslik a:link,
+body.koyu-sayfa .kart-baslik a:visited {
+  text-decoration: none;
+}
+
+body.koyu-sayfa .menu a:hover,
+body.koyu-sayfa .kart-baslik a:hover {
+  color: #ffd666;
+  text-decoration: none;
+  border-color: #ffd666;
+}
+
+body.koyu-sayfa .kart,
+body.koyu-sayfa .detay-kutu {
+  background-color: rgba(10, 18, 38, 0.58);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 224, 130, 0.25);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+}
+
+body.koyu-sayfa .kart:hover {
+  border-color: rgba(255, 214, 102, 0.75);
+}
+
+body.koyu-sayfa .detay-kutu {
+  width: 640px;
+  margin: 24px auto;
+}
+
+body.koyu-sayfa .detay-kutu img {
+  display: block;
+  width: 480px;
+  height: 270px;
+  margin: 0 auto;
+}
+
+body.koyu-sayfa .detay-kutu .aciklama {
+  width: 480px;
+  margin: 16px auto 0 auto;
+  text-align: left;
+}
+
+body.koyu-sayfa .detay-kutu .aciklama-liste {
+  width: 480px;
+  margin: 12px auto 0 auto;
+  padding-left: 22px;
+  text-align: left;
+  line-height: 1.6;
+  font-size: 15px;
+  color: #f6e7b4;
+}
+
+body.koyu-sayfa .detay-kutu .aciklama-liste li {
+  margin-bottom: 10px;
+}
+
+.alt-saat {
+  clear: both;
+  margin: 28px auto 14px auto;
+  font-family: "Arial", Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.6px;
+  color: #f6e7b4;
+  opacity: 0.78;
+  text-align: center;
+}
+
+.isim-aciklama {
+  width: 380px;
+  max-width: calc(100% - 32px);
+  margin: 24px auto 0 auto;
+  padding: 12px 16px;
+  font-family: "Arial", Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.6px;
+  line-height: 1.5;
+  color: #f6e7b4;
+  opacity: 0.78;
+  text-align: center;
+  background-color: rgba(10, 18, 38, 0.42);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 224, 130, 0.2);
+}
